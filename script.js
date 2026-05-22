@@ -4,17 +4,22 @@ menu.onclick=()=>{
     menu.classList.toggle('bx-x');
     navbar.classList.toggle('active')
 }
-window.onscroll()=>{
-    menu.classList.remove('bx-x');
-    navbar.classList.remove('active')
-}
-//Typing Text  Code
- 
-const typed = new Typed('multiple-text', {
-      strings: ['hysical Fitness', 'Weight Gain', 'Strength Training', 'Nutrition'],
-      typeSpeed: 60,
-      backSpeed: 60,
-      backDelay: 1000,
-      loop: true,
-    });
 
+const toggleButton = document.getElementById('theme-toggle'); 
+
+ 
+
+toggleButton.addEventListener('click', function() { 
+
+    document.body.classList.toggle('dark-mode'); 
+
+    if (document.body.classList.contains('dark-mode')) { 
+
+        toggleButton.textContent = 'Light Mode'; 
+
+    } else { 
+
+        toggleButton.textContent = 'Dark Mode'; 
+
+    } 
+})

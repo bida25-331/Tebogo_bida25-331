@@ -10,7 +10,7 @@
  font-family: -apple-system, sans-serif;
 }
 :root{
-    --bg-color: #000;
+    --bg-color: #333333;
     --snd-bg-color:#111;
     --text-color: #fff;
     --main-color:  coral;
@@ -23,6 +23,7 @@ html {
 body{
     background-color: var(--bg-color);
     color: var(--text-color);
+    transition: background-color 0.3s, color 0.3s;
 }
 Section  {
     min-height: 100vh;
@@ -498,3 +499,14 @@ font-size: 5rem;
         font-size: 50%;
     }
 }
+body.dark-mode { 
+
+    background-color: #111111; 
+
+    color: white; 
+
+} 
+
+body.dark-mode nav { background-color: #222222; } 
+
+#theme-toggle { padding: 8px 16px; cursor: pointer; margin: 10px; } 
